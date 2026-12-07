@@ -17,5 +17,5 @@ end
 # `bundle config set --local without "lint"`.
 group :lint do
   gem "rubocop", "~> 1.93"
-  gem "rubocop-rspec", "~> 3.10"
+  gem "rubocop-rspec", "~> 3.11"
 end
