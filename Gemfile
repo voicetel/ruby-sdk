@@ -8,7 +8,7 @@ group :development, :test do
   gem "rake", "~> 13.0"
   gem "rspec", "~> 3.13"
   gem "simplecov", "~> 1.2", require: false
-  gem "webmock", "~> 3.42"
+  gem "webmock", "~> 4.1"
 end
 
 # RuboCop's transitive deps (parallel, public_suffix, ...) require Ruby 3.3+,
